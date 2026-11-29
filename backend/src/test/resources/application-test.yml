@@ -1,0 +1,7 @@
+spring:
+  datasource:
+    url: ${TEST_DB_URL:jdbc:postgresql://localhost:5432/btp_location_test}
+    username: ${DB_USERNAME:btp}
+    password: ${DB_PASSWORD:btp}
+  flyway:
+    clean-disabled: false
